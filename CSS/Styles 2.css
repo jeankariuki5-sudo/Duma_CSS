@@ -1,0 +1,20 @@
+body{background-color: rgb(97, 59, 59);}
+h1{text-align: center;
+   letter-spacing: 25px;
+   word-spacing: 20px;}
+p{text-align: center;}
+h2{color: azure;
+   background-color: rgb(90, 10, 10);
+   height: 400px;
+   width: 1000px; 
+   padding: 50px 40px 30px;
+   margin: 50px;
+   border-top: 10px double black;
+   border-left: 10px solid rgb(161, 71, 71);
+   border-right: 10px solid rgb(161, 71, 71);
+   border-bottom: 10px solid rgb(161, 71, 71);}
+a{color: beige;
+  background-color: rgb(90, 10, 10);
+  padding: 10px;}
+a:hover{background-color: gray;}
+   

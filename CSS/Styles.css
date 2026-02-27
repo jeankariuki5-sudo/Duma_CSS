@@ -1,0 +1,36 @@
+body{background-color: rgb(131, 127, 127);}
+/* Text formatting styles */
+h1{color: rgb(82, 23, 23);
+    background-color: rgb(153, 76, 101);
+    letter-spacing: 10px;
+    word-spacing: 20px;}
+p{text-align: center;
+text-transform: capitalize;
+text-decoration: underline;
+text-indent: 20px;
+line-height: 2;}
+/* Box model */
+h2{color: rgb(59, 12, 12);
+background-color: rgb(226, 131, 131);
+height: 400px;
+width: 1000px;
+/* Padding */
+padding-top: 50px;
+padding-right: 50px;
+padding-bottom: 50px;
+padding-left: 50px;
+/* Margins */
+margin-top: 30px;
+margin-right: 50px;
+margin-bottom: 50px;
+margin-left: 100px;
+/* Borders */
+border-top: 10px double rgb(66, 9, 71);
+border-right: 10px dotted purple;
+border-bottom: 10px groove black;
+border-left: 10px solid rgb(129, 60, 71);} 
+a{color: beige;
+background-color: black;
+text-decoration: none;
+padding: 10px;}
+a:hover{background-color: rgb(117, 110, 110);}

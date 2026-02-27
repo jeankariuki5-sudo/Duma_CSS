@@ -1,0 +1,22 @@
+body{background-color: rgb(114, 109, 109);}
+#d1{background-color: black;
+    height: 100px;
+    width: 600px;
+    margin-top: 300px;
+    margin-left: 300px;}
+.d2{background-color: white;
+    height: 20px;
+    width: 600px;
+    margin-left: 300px;}
+#d3{background-color: red;
+    height: 100px;
+    width: 600px;
+    margin-left: 300px;}
+#d4{background-color: green;
+    height: 100px;
+    width: 600px;
+    margin-left: 300px;}
+img{width: 120px;
+    height: 220px;
+    margin-left: 540px;
+    margin-bottom: -570px;}

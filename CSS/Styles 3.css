@@ -1,0 +1,22 @@
+body{background-image: url("../images/background.webp");
+     background-repeat: no-repeat;
+     background-size: cover;}
+#para1{color: rgb(66, 2, 13);
+       background-color: rgb(224, 128, 128);
+       height: 100px;}
+#para2{color: burlywood;
+       background-color: rgb(224, 128, 128);
+       height: 100px;}
+#para3{color: white;
+       background-color: brown;
+       height: 100px;}
+.para4{color: rgb(75, 1, 1);
+       background-color: rgb(158, 131, 131);
+       height: 100px;}
+    /* Style for divs */
+#d1{color: rgb(146, 77, 77);
+    background-color: rgb(73, 67, 67);
+    height: 100px;}
+#d2{color: rgb(230, 139, 139);
+    background-color: rgb(43, 37, 37);
+    height: 100px;}
